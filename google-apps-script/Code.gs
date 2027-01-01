@@ -25,7 +25,7 @@
  */
 
 // ─── CONFIGURATION ─────────────────────────────────────────────────
-const SPREADSHEET_ID = '1Qqjxf6j_q6xgpb0bojvRjLhWEtpR5QdJMFGFJ2EuhCw';
+const SPREADSHEET_ID = '1gtOlanJUwvTms_ocqOGlMkoKnbZy1Re-1ziuW_M1tsg';
 const STUDENTS_SHEET = 'Students';
 const ATTENDANCE_SHEET = 'Attendance';
 const USERS_SHEET = 'Users';
